@@ -1,0 +1,2422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday Jeetu Bhaiya &amp; Happy New Year 2027! 🎂🎆</title>
+  <meta name="description" content="A special Double Dhamaka Birthday + New Year 2027 website for Jitender (Jeetu Bhaiya) from his Chota Bhai — filled with jokes, blessings, and love." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-deep: #070914;
+      --bg-mid: #101228;
+      --bg-card: rgba(20, 23, 48, 0.72);
+      --bg-card-strong: rgba(24, 27, 56, 0.9);
+      --gold: #f7c948;
+      --gold-soft: #ffe394;
+      --amber: #ff8c42;
+      --rose: #ff4d7d;
+      --mint: #4de2c3;
+      --lavender: #a78bfa;
+      --cream: #fff7e6;
+      --muted: #b8bed8;
+      --border: rgba(247, 201, 72, 0.22);
+      --border-soft: rgba(255, 255, 255, 0.1);
+      --shadow-gold: 0 18px 50px rgba(247, 201, 72, 0.16);
+      --shadow-dark: 0 24px 60px rgba(0, 0, 0, 0.48);
+      --radius-lg: 26px;
+      --radius-md: 18px;
+      --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      --font-serif: 'Playfair Display', Georgia, serif;
+      --font-mono: 'Space Grotesk', system-ui, sans-serif;
+      --font-hand: 'Caveat', 'Segoe Script', cursive;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--bg-deep);
+    }
+
+    body {
+      font-family: var(--font-sans);
+      color: var(--cream);
+      background:
+        radial-gradient(ellipse 80% 55% at 15% -5%, rgba(255, 77, 125, 0.16), transparent 60%),
+        radial-gradient(ellipse 75% 50% at 88% 8%, rgba(247, 201, 72, 0.16), transparent 58%),
+        radial-gradient(ellipse 70% 55% at 50% 60%, rgba(116, 79, 224, 0.14), transparent 65%),
+        linear-gradient(180deg, #070914 0%, #0c0e22 45%, #090b18 100%);
+      min-height: 100vh;
+      overflow-x: clip;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    #sky-canvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    #confetti-canvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 90;
+    }
+
+    /* ---------- Intro Surprise Curtain ---------- */
+    #intro-gate {
+      position: fixed;
+      inset: 0;
+      z-index: 120;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      background:
+        radial-gradient(circle at 50% 35%, rgba(247, 201, 72, 0.2), transparent 45%),
+        radial-gradient(circle at 20% 80%, rgba(255, 77, 125, 0.18), transparent 45%),
+        rgba(6, 8, 18, 0.96);
+      backdrop-filter: blur(18px);
+      transition: opacity 0.65s ease, visibility 0.65s ease, transform 0.65s ease;
+    }
+
+    #intro-gate.hidden {
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transform: scale(1.04);
+    }
+
+    .intro-card {
+      width: 100%;
+      max-width: 520px;
+      text-align: center;
+      padding: 42px 28px 34px;
+      border-radius: 30px;
+      background: linear-gradient(155deg, rgba(28, 30, 62, 0.92), rgba(14, 16, 36, 0.96));
+      border: 1px solid rgba(247, 201, 72, 0.35);
+      box-shadow: 0 30px 90px rgba(0, 0, 0, 0.65), 0 0 60px rgba(247, 201, 72, 0.14);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .intro-card::before {
+      content: "";
+      position: absolute;
+      inset: -1px;
+      border-radius: 30px;
+      padding: 1px;
+      background: linear-gradient(135deg, rgba(247, 201, 72, 0.6), rgba(255, 77, 125, 0.4), rgba(77, 226, 195, 0.35));
+      -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+      -webkit-mask-composite: xor;
+      mask-composite: exclude;
+      pointer-events: none;
+    }
+
+    .gift-bounce {
+      font-size: 4.5rem;
+      display: inline-block;
+      margin-bottom: 14px;
+      filter: drop-shadow(0 12px 24px rgba(247, 201, 72, 0.35));
+      animation: giftFloat 2.4s ease-in-out infinite;
+    }
+
+    @keyframes giftFloat {
+      0%, 100% { transform: translateY(0) rotate(-3deg); }
+      50% { transform: translateY(-10px) rotate(3deg); }
+    }
+
+    .intro-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(247, 201, 72, 0.12);
+      border: 1px solid rgba(247, 201, 72, 0.3);
+      color: var(--gold-soft);
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+
+    .intro-title {
+      font-family: var(--font-serif);
+      font-size: clamp(1.9rem, 5vw, 2.7rem);
+      line-height: 1.15;
+      margin-bottom: 12px;
+    }
+
+    .gold-text {
+      background: linear-gradient(120deg, #fff1b8 0%, #f7c948 45%, #ff8c42 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .intro-sub {
+      color: var(--muted);
+      font-size: 1rem;
+      max-width: 400px;
+      margin: 0 auto 24px;
+    }
+
+    .intro-note {
+      margin-top: 16px;
+      font-size: 0.82rem;
+      color: rgba(184, 190, 216, 0.78);
+    }
+
+    /* ---------- Top Navigation ---------- */
+    .topbar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 60;
+      padding: 12px 20px;
+      transition: background 0.3s ease, border-color 0.3s ease;
+      background: rgba(7, 9, 20, 0.58);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+    }
+
+    .topbar-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--cream);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      font-size: 0.98rem;
+      white-space: nowrap;
+    }
+
+    .brand-badge {
+      display: grid;
+      place-items: center;
+      width: 34px;
+      height: 34px;
+      border-radius: 11px;
+      background: linear-gradient(135deg, var(--gold), var(--amber));
+      color: #161208;
+      font-size: 1.05rem;
+      box-shadow: 0 6px 18px rgba(247, 201, 72, 0.35);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--muted);
+      font-size: 0.85rem;
+      font-weight: 600;
+      padding: 7px 12px;
+      border-radius: 999px;
+      transition: color 0.2s, background 0.2s;
+    }
+
+    .nav-links a:hover {
+      color: var(--cream);
+      background: rgba(255, 255, 255, 0.08);
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .icon-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 13px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      background: rgba(255, 255, 255, 0.06);
+      color: var(--cream);
+      font-family: inherit;
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: transform 0.2s, background 0.2s, border-color 0.2s;
+      white-space: nowrap;
+    }
+
+    .icon-btn:hover {
+      background: rgba(247, 201, 72, 0.16);
+      border-color: rgba(247, 201, 72, 0.45);
+      transform: translateY(-1px);
+    }
+
+    /* ---------- Shared Buttons ---------- */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      padding: 13px 24px;
+      border-radius: 999px;
+      border: none;
+      font-family: inherit;
+      font-weight: 700;
+      font-size: 0.96rem;
+      cursor: pointer;
+      text-decoration: none;
+      transition: transform 0.22s ease, box-shadow 0.22s ease, background 0.22s ease;
+    }
+
+    .btn:active {
+      transform: scale(0.97);
+    }
+
+    .btn-primary {
+      background: linear-gradient(125deg, #ffe07d 0%, #f7c948 45%, #ff8c42 100%);
+      color: #1a1204;
+      box-shadow: 0 12px 30px rgba(247, 201, 72, 0.34);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 16px 38px rgba(247, 201, 72, 0.48);
+    }
+
+    .btn-secondary {
+      background: rgba(255, 255, 255, 0.08);
+      color: var(--cream);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      backdrop-filter: blur(8px);
+    }
+
+    .btn-secondary:hover {
+      background: rgba(255, 255, 255, 0.14);
+      border-color: rgba(247, 201, 72, 0.45);
+      transform: translateY(-2px);
+    }
+
+    .btn-rose {
+      background: linear-gradient(125deg, #ff6b93, #ff4d7d);
+      color: #fff;
+      box-shadow: 0 12px 28px rgba(255, 77, 125, 0.32);
+    }
+
+    .btn-rose:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 16px 34px rgba(255, 77, 125, 0.44);
+    }
+
+    /* ---------- Page Layout ---------- */
+    main {
+      position: relative;
+      z-index: 5;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 96px 20px 70px;
+    }
+
+    section {
+      margin-bottom: 84px;
+      scroll-margin-top: 84px;
+    }
+
+    .section-head {
+      text-align: center;
+      max-width: 680px;
+      margin: 0 auto 38px;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--gold-soft);
+      background: rgba(247, 201, 72, 0.11);
+      border: 1px solid rgba(247, 201, 72, 0.28);
+      margin-bottom: 14px;
+    }
+
+    .section-head h2 {
+      font-family: var(--font-serif);
+      font-size: clamp(1.9rem, 4.4vw, 2.85rem);
+      line-height: 1.15;
+      margin-bottom: 12px;
+      letter-spacing: -0.01em;
+    }
+
+    .section-head p {
+      color: var(--muted);
+      font-size: 1.03rem;
+    }
+
+    /* Reveal animation */
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.65s ease, transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* ---------- Hero ---------- */
+    .hero {
+      text-align: center;
+      padding: 34px 0 18px;
+      position: relative;
+    }
+
+    .hero-badges {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 22px;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 8px 16px;
+      border-radius: 999px;
+      font-family: var(--font-mono);
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      color: var(--cream);
+    }
+
+    .pill.gold {
+      background: rgba(247, 201, 72, 0.13);
+      border-color: rgba(247, 201, 72, 0.35);
+      color: var(--gold-soft);
+    }
+
+    .pill.rose {
+      background: rgba(255, 77, 125, 0.13);
+      border-color: rgba(255, 77, 125, 0.35);
+      color: #ffb3c7;
+    }
+
+    .hero h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(2.55rem, 7vw, 4.8rem);
+      line-height: 1.07;
+      letter-spacing: -0.02em;
+      margin-bottom: 14px;
+      text-shadow: 0 12px 45px rgba(247, 201, 72, 0.14);
+    }
+
+    .hero-nickname {
+      font-family: var(--font-hand);
+      font-size: clamp(1.65rem, 3.8vw, 2.35rem);
+      color: var(--gold-soft);
+      margin-bottom: 18px;
+      transform: rotate(-1.5deg);
+      display: inline-block;
+    }
+
+    .hero-lead {
+      max-width: 680px;
+      margin: 0 auto 30px;
+      font-size: clamp(1rem, 2.2vw, 1.18rem);
+      color: var(--muted);
+    }
+
+    .hero-lead strong {
+      color: var(--cream);
+    }
+
+    /* Countdown Box */
+    .countdown-wrap {
+      max-width: 720px;
+      margin: 0 auto 30px;
+      padding: 24px 20px;
+      border-radius: var(--radius-lg);
+      background: linear-gradient(155deg, rgba(25, 28, 58, 0.8), rgba(14, 16, 36, 0.86));
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-gold), var(--shadow-dark);
+      backdrop-filter: blur(12px);
+    }
+
+    .countdown-label {
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      letter-spacing: 0.11em;
+      text-transform: uppercase;
+      color: var(--gold-soft);
+      margin-bottom: 14px;
+    }
+
+    .countdown-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .time-box {
+      padding: 16px 8px;
+      border-radius: 18px;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .time-num {
+      font-family: var(--font-mono);
+      font-size: clamp(1.8rem, 4.6vw, 2.75rem);
+      font-weight: 700;
+      line-height: 1;
+      color: var(--gold);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .time-unit {
+      font-size: 0.74rem;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-top: 6px;
+    }
+
+    .live-banner {
+      display: none;
+      padding: 14px 10px;
+      font-family: var(--font-serif);
+      font-size: clamp(1.35rem, 3.6vw, 2rem);
+      color: var(--gold-soft);
+    }
+
+    .countdown-wrap.is-live .countdown-grid {
+      display: none;
+    }
+
+    .countdown-wrap.is-live .live-banner {
+      display: block;
+    }
+
+    .hero-cta {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+
+    .tap-hint {
+      font-size: 0.85rem;
+      color: rgba(184, 190, 216, 0.8);
+    }
+
+    /* ---------- Marquee Strip ---------- */
+    .marquee {
+      overflow: hidden;
+      border-top: 1px solid rgba(247, 201, 72, 0.18);
+      border-bottom: 1px solid rgba(247, 201, 72, 0.18);
+      background: rgba(247, 201, 72, 0.06);
+      padding: 12px 0;
+      margin-bottom: 72px;
+      border-radius: 14px;
+    }
+
+    .marquee-track {
+      display: flex;
+      width: max-content;
+      gap: 34px;
+      animation: scrollLeft 28s linear infinite;
+      font-family: var(--font-mono);
+      font-size: 0.86rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      color: var(--gold-soft);
+      white-space: nowrap;
+    }
+
+    @keyframes scrollLeft {
+      from { transform: translateX(0); }
+      to { transform: translateX(-50%); }
+    }
+
+    /* ---------- Interactive Cake Section ---------- */
+    .cake-panel {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 28px;
+      align-items: center;
+      padding: 36px 32px;
+      border-radius: var(--radius-lg);
+      background: linear-gradient(155deg, rgba(23, 26, 56, 0.82), rgba(14, 16, 36, 0.9));
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-dark);
+    }
+
+    .cake-stage {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 290px;
+      position: relative;
+      padding: 20px 10px 10px;
+      border-radius: 22px;
+      background: radial-gradient(circle at 50% 40%, rgba(247, 201, 72, 0.15), transparent 65%);
+    }
+
+    .cake {
+      position: relative;
+      width: 240px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      transition: transform 0.4s ease;
+    }
+
+    .cake.cut {
+      transform: scale(1.04);
+    }
+
+    .candles-row {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      margin-bottom: -4px;
+      z-index: 3;
+    }
+
+    .candle {
+      position: relative;
+      width: 14px;
+      height: 52px;
+      border-radius: 6px 6px 3px 3px;
+      background: repeating-linear-gradient(
+        -35deg,
+        #ffe082,
+        #ffe082 7px,
+        #ff6b93 7px,
+        #ff6b93 14px
+      );
+      cursor: pointer;
+      border: none;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+      transition: transform 0.15s ease;
+    }
+
+    .candle:hover {
+      transform: scale(1.08);
+    }
+
+    .candle::before {
+      content: "";
+      position: absolute;
+      top: -8px;
+      left: 50%;
+      width: 2px;
+      height: 9px;
+      background: #222;
+      transform: translateX(-50%);
+    }
+
+    .flame {
+      position: absolute;
+      top: -28px;
+      left: 50%;
+      width: 16px;
+      height: 24px;
+      transform: translateX(-50%);
+      border-radius: 50% 50% 50% 50% / 62% 62% 38% 38%;
+      background: radial-gradient(circle at 50% 70%, #fffdf0 0%, #ffe066 36%, #ff8c24 72%, rgba(255, 77, 125, 0.2) 100%);
+      box-shadow: 0 0 18px #ffb703, 0 0 36px rgba(255, 140, 36, 0.7);
+      animation: flicker 0.18s infinite alternate;
+      transform-origin: center bottom;
+      transition: opacity 0.25s ease, transform 0.25s ease;
+    }
+
+    @keyframes flicker {
+      0% { transform: translateX(-50%) scale(1) rotate(-3deg); }
+      100% { transform: translateX(-50%) scale(1.07, 0.94) rotate(3deg); }
+    }
+
+    .smoke {
+      position: absolute;
+      top: -32px;
+      left: 50%;
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: rgba(225, 228, 240, 0.6);
+      transform: translateX(-50%);
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .candle.out .flame {
+      opacity: 0;
+      transform: translateX(-50%) scale(0.2);
+      animation: none;
+      box-shadow: none;
+    }
+
+    .candle.out .smoke {
+      animation: puff 1.2s ease-out forwards;
+    }
+
+    @keyframes puff {
+      0% { opacity: 0.7; transform: translate(-50%, 0) scale(0.6); }
+      100% { opacity: 0; transform: translate(-50%, -44px) scale(2.4); }
+    }
+
+    .cake-top {
+      width: 196px;
+      height: 58px;
+      border-radius: 18px 18px 10px 10px;
+      background: linear-gradient(180deg, #ffd1dc 0%, #ff7fa2 100%);
+      position: relative;
+      z-index: 2;
+      box-shadow: inset 0 6px 14px rgba(255, 255, 255, 0.35), 0 8px 18px rgba(0, 0, 0, 0.25);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .cake-top-text {
+      font-family: var(--font-mono);
+      font-weight: 700;
+      font-size: 0.85rem;
+      letter-spacing: 0.14em;
+      color: #4f0e25;
+      margin-top: 8px;
+    }
+
+    .drip-layer {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 18px;
+      background: #fff7e6;
+      border-radius: 18px 18px 8px 8px;
+    }
+
+    .cake-base {
+      width: 236px;
+      height: 76px;
+      margin-top: -6px;
+      border-radius: 14px 14px 20px 20px;
+      background: linear-gradient(180deg, #5c3317 0%, #3a1f0e 100%);
+      position: relative;
+      box-shadow: inset 0 10px 16px rgba(255, 200, 130, 0.14), 0 14px 26px rgba(0, 0, 0, 0.45);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .cake-base::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 14px;
+      background: repeating-radial-gradient(circle at 12px 0, #f7c948 0, #f7c948 12px, transparent 13px);
+    }
+
+    .cake-base-label {
+      font-family: var(--font-hand);
+      font-size: 1.7rem;
+      color: var(--gold-soft);
+      margin-top: 10px;
+    }
+
+    .cake-plate {
+      width: 274px;
+      height: 16px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, #98a2b3, #eef2f6, #98a2b3);
+      margin-top: -3px;
+      box-shadow: 0 14px 30px rgba(0, 0, 0, 0.55);
+    }
+
+    .cake-slice-toast {
+      margin-top: 14px;
+      min-height: 24px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--gold-soft);
+      text-align: center;
+    }
+
+    .cake-info h3 {
+      font-family: var(--font-serif);
+      font-size: clamp(1.55rem, 3.2vw, 2.1rem);
+      margin-bottom: 10px;
+    }
+
+    .cake-info p {
+      color: var(--muted);
+      margin-bottom: 18px;
+    }
+
+    .cake-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+
+    .wish-reveal-box {
+      padding: 16px 18px;
+      border-radius: 16px;
+      background: rgba(247, 201, 72, 0.09);
+      border: 1px dashed rgba(247, 201, 72, 0.45);
+      font-size: 0.95rem;
+      color: var(--cream);
+      transition: all 0.35s ease;
+    }
+
+    .wish-reveal-box.celebrated {
+      background: rgba(77, 226, 195, 0.12);
+      border-style: solid;
+      border-color: rgba(77, 226, 195, 0.48);
+    }
+
+    /* ---------- Joke / Roast Cards ---------- */
+    .jokes-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 18px;
+    }
+
+    .joke-card {
+      padding: 24px 22px;
+      border-radius: 22px;
+      background: var(--bg-card);
+      border: 1px solid var(--border-soft);
+      backdrop-filter: blur(10px);
+      transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .joke-card:hover {
+      transform: translateY(-5px);
+      border-color: rgba(247, 201, 72, 0.42);
+      box-shadow: 0 20px 42px rgba(0, 0, 0, 0.35);
+    }
+
+    .joke-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 12px;
+    }
+
+    .joke-emoji {
+      font-size: 1.9rem;
+    }
+
+    .joke-tag {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--amber);
+      background: rgba(255, 140, 66, 0.12);
+      border: 1px solid rgba(255, 140, 66, 0.28);
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+
+    .joke-card h3 {
+      font-size: 1.1rem;
+      font-weight: 800;
+      margin-bottom: 8px;
+      color: var(--cream);
+    }
+
+    .joke-card p {
+      color: var(--muted);
+      font-size: 0.96rem;
+    }
+
+    .joke-punch {
+      margin-top: 12px;
+      padding-top: 10px;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      font-family: var(--font-hand);
+      font-size: 1.28rem;
+      color: var(--gold-soft);
+    }
+
+    /* Random joke machine */
+    .joke-machine {
+      margin-top: 28px;
+      padding: 28px 24px;
+      border-radius: var(--radius-lg);
+      background: linear-gradient(135deg, rgba(255, 77, 125, 0.14), rgba(247, 201, 72, 0.1));
+      border: 1px solid rgba(255, 77, 125, 0.34);
+      text-align: center;
+    }
+
+    .joke-machine-text {
+      font-size: clamp(1.08rem, 2.4vw, 1.32rem);
+      font-weight: 700;
+      color: var(--cream);
+      max-width: 720px;
+      margin: 12px auto 20px;
+      min-height: 58px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: opacity 0.2s ease;
+    }
+
+    /* ---------- Meme Meter + Prank Poll ---------- */
+    .fun-split {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+    }
+
+    .panel-card {
+      padding: 28px 26px;
+      border-radius: var(--radius-lg);
+      background: var(--bg-card);
+      border: 1px solid var(--border-soft);
+      backdrop-filter: blur(12px);
+      box-shadow: var(--shadow-dark);
+    }
+
+    .panel-card h3 {
+      font-family: var(--font-serif);
+      font-size: 1.55rem;
+      margin-bottom: 6px;
+    }
+
+    .panel-sub {
+      color: var(--muted);
+      font-size: 0.94rem;
+      margin-bottom: 22px;
+    }
+
+    .meter-item {
+      margin-bottom: 18px;
+    }
+
+    .meter-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .meter-label {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.9rem;
+      font-weight: 700;
+      margin-bottom: 7px;
+    }
+
+    .meter-label span:last-child {
+      font-family: var(--font-mono);
+      color: var(--gold-soft);
+    }
+
+    .meter-track {
+      height: 12px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.08);
+      overflow: hidden;
+    }
+
+    .meter-fill {
+      height: 100%;
+      width: 0;
+      border-radius: 999px;
+      transition: width 1.2s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .poll-zone {
+      position: relative;
+      min-height: 220px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .poll-options {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+
+    .poll-btn {
+      padding: 12px 10px;
+      border-radius: 14px;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      background: rgba(255, 255, 255, 0.06);
+      color: var(--cream);
+      font-family: inherit;
+      font-weight: 700;
+      font-size: 0.9rem;
+      cursor: pointer;
+      transition: transform 0.2s, background 0.2s, border-color 0.2s;
+    }
+
+    .poll-btn:hover {
+      background: rgba(247, 201, 72, 0.18);
+      border-color: var(--gold);
+      transform: translateY(-2px);
+    }
+
+    .poll-btn.selected {
+      background: linear-gradient(125deg, var(--gold), var(--amber));
+      color: #1a1204;
+      border-color: transparent;
+    }
+
+    .dodge-arena {
+      position: relative;
+      height: 62px;
+      border-radius: 14px;
+      border: 1px dashed rgba(255, 77, 125, 0.35);
+      background: rgba(255, 77, 125, 0.05);
+      overflow: hidden;
+      margin-bottom: 14px;
+    }
+
+    #no-party-btn {
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      transform: translate(-50%, -50%);
+      padding: 9px 16px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 77, 125, 0.55);
+      background: rgba(255, 77, 125, 0.2);
+      color: #ffd0de;
+      font-family: inherit;
+      font-size: 0.85rem;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: left 0.18s ease, top 0.18s ease, transform 0.18s ease;
+    }
+
+    .poll-result {
+      font-size: 0.94rem;
+      color: var(--mint);
+      font-weight: 600;
+      min-height: 24px;
+    }
+
+    /* ---------- Future Blessings ---------- */
+    .blessings-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 20px;
+    }
+
+    .blessing-card {
+      padding: 26px 24px;
+      border-radius: 24px;
+      background: linear-gradient(160deg, rgba(25, 29, 60, 0.85), rgba(14, 17, 36, 0.9));
+      border: 1px solid rgba(247, 201, 72, 0.2);
+      transition: transform 0.25s ease, border-color 0.25s ease;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .blessing-card::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: 110px;
+      height: 110px;
+      background: radial-gradient(circle, rgba(247, 201, 72, 0.12), transparent 70%);
+      pointer-events: none;
+    }
+
+    .blessing-card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(247, 201, 72, 0.5);
+    }
+
+    .blessing-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 15px;
+      display: grid;
+      place-items: center;
+      font-size: 1.55rem;
+      margin-bottom: 14px;
+      background: rgba(247, 201, 72, 0.14);
+      border: 1px solid rgba(247, 201, 72, 0.3);
+    }
+
+    .blessing-card h3 {
+      font-size: 1.18rem;
+      font-weight: 800;
+      margin-bottom: 8px;
+      color: var(--gold-soft);
+    }
+
+    .blessing-card p {
+      color: var(--muted);
+      font-size: 0.96rem;
+    }
+
+    /* Lucky Blessing Envelope */
+    .fortune-box {
+      margin-top: 28px;
+      text-align: center;
+      padding: 28px 22px;
+      border-radius: var(--radius-lg);
+      background: linear-gradient(145deg, rgba(77, 226, 195, 0.1), rgba(167, 139, 250, 0.1));
+      border: 1px solid rgba(77, 226, 195, 0.32);
+    }
+
+    .fortune-slip {
+      max-width: 650px;
+      margin: 16px auto 20px;
+      padding: 20px 22px;
+      border-radius: 18px;
+      background: rgba(9, 12, 26, 0.72);
+      border: 1px solid rgba(247, 201, 72, 0.3);
+      font-family: var(--font-serif);
+      font-size: clamp(1.1rem, 2.6vw, 1.38rem);
+      font-style: italic;
+      color: var(--gold-soft);
+      min-height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: opacity 0.2s ease;
+    }
+
+    /* ---------- Letter from Chota Bhai ---------- */
+    .letter-card {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 46px 40px 40px;
+      border-radius: 28px;
+      background:
+        radial-gradient(circle at 90% 10%, rgba(247, 201, 72, 0.18), transparent 40%),
+        linear-gradient(160deg, #fff8e8 0%, #f9ebd2 100%);
+      color: #2c2013;
+      box-shadow: 0 30px 70px rgba(0, 0, 0, 0.55);
+      position: relative;
+      border: 1px solid rgba(214, 175, 92, 0.55);
+    }
+
+    .letter-seal {
+      position: absolute;
+      top: -22px;
+      left: 50%;
+      transform: translateX(-50%);
+      padding: 8px 20px;
+      border-radius: 999px;
+      background: linear-gradient(125deg, #c73256, #9e1f3e);
+      color: #fff8e8;
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      box-shadow: 0 10px 24px rgba(158, 31, 62, 0.4);
+      white-space: nowrap;
+    }
+
+    .letter-card h3 {
+      font-family: var(--font-serif);
+      font-size: clamp(1.6rem, 3.8vw, 2.25rem);
+      color: #4f2d11;
+      margin-bottom: 18px;
+    }
+
+    .letter-body p {
+      font-size: 1.05rem;
+      line-height: 1.8;
+      margin-bottom: 15px;
+      color: #3a2a19;
+    }
+
+    .letter-sign {
+      margin-top: 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      flex-wrap: wrap;
+      gap: 16px;
+      border-top: 1px dashed rgba(99, 66, 30, 0.3);
+      padding-top: 18px;
+    }
+
+    .sign-name {
+      font-family: var(--font-hand);
+      font-size: 2.2rem;
+      line-height: 1.05;
+      color: #9e1f3e;
+    }
+
+    .sign-meta {
+      font-size: 0.88rem;
+      color: #6b4e31;
+      font-weight: 600;
+    }
+
+    /* ---------- E-Sign Contract ---------- */
+    .contract-card {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 34px 30px;
+      border-radius: var(--radius-lg);
+      background: linear-gradient(155deg, rgba(24, 27, 56, 0.88), rgba(14, 16, 36, 0.94));
+      border: 1px solid rgba(247, 201, 72, 0.32);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .contract-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      padding-bottom: 16px;
+      border-bottom: 1px dashed rgba(255, 255, 255, 0.16);
+      margin-bottom: 20px;
+    }
+
+    .contract-head h3 {
+      font-family: var(--font-serif);
+      font-size: 1.55rem;
+      color: var(--gold-soft);
+    }
+
+    .contract-list {
+      list-style: none;
+      display: grid;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+
+    .contract-list label {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 12px 14px;
+      border-radius: 14px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+
+    .contract-list label:hover {
+      background: rgba(247, 201, 72, 0.09);
+    }
+
+    .contract-list input[type="checkbox"] {
+      width: 19px;
+      height: 19px;
+      margin-top: 3px;
+      accent-color: var(--gold);
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    .stamp-overlay {
+      position: absolute;
+      right: 26px;
+      bottom: 26px;
+      padding: 12px 20px;
+      border: 4px solid var(--mint);
+      border-radius: 14px;
+      color: var(--mint);
+      font-family: var(--font-mono);
+      font-weight: 700;
+      font-size: 0.95rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      text-align: center;
+      transform: rotate(-12deg) scale(2.2);
+      opacity: 0;
+      pointer-events: none;
+      transition: transform 0.35s cubic-bezier(0.22, 1.4, 0.36, 1), opacity 0.25s ease;
+      background: rgba(12, 24, 34, 0.72);
+    }
+
+    .contract-card.approved .stamp-overlay {
+      transform: rotate(-12deg) scale(1);
+      opacity: 1;
+    }
+
+    /* ---------- Footer ---------- */
+    footer {
+      position: relative;
+      z-index: 5;
+      text-align: center;
+      padding: 46px 20px 64px;
+      border-top: 1px solid rgba(255, 255, 255, 0.09);
+      background: rgba(6, 8, 18, 0.65);
+    }
+
+    footer h2 {
+      font-family: var(--font-serif);
+      font-size: clamp(1.8rem, 4.5vw, 2.7rem);
+      margin-bottom: 10px;
+    }
+
+    footer p {
+      color: var(--muted);
+      max-width: 560px;
+      margin: 0 auto 24px;
+    }
+
+    .footer-actions {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 26px;
+    }
+
+    .tiny-credit {
+      font-size: 0.82rem;
+      color: rgba(184, 190, 216, 0.66);
+    }
+
+    /* ---------- Toast ---------- */
+    #toast {
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      z-index: 150;
+      padding: 12px 22px;
+      border-radius: 999px;
+      background: rgba(20, 24, 48, 0.96);
+      border: 1px solid rgba(247, 201, 72, 0.45);
+      color: var(--cream);
+      font-size: 0.9rem;
+      font-weight: 700;
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.55);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.25s ease, transform 0.25s ease;
+      max-width: calc(100vw - 32px);
+      text-align: center;
+    }
+
+    #toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    /* ---------- Responsive ---------- */
+    @media (max-width: 860px) {
+      .nav-links {
+        display: none;
+      }
+      .cake-panel,
+      .fun-split {
+        grid-template-columns: 1fr;
+      }
+      .letter-card {
+        padding: 40px 24px 32px;
+      }
+    }
+
+    @media (max-width: 520px) {
+      main {
+        padding: 84px 14px 56px;
+      }
+      .countdown-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .cake-panel,
+      .panel-card,
+      .contract-card {
+        padding: 24px 18px;
+      }
+      .poll-options {
+        grid-template-columns: 1fr;
+      }
+      .stamp-overlay {
+        position: static;
+        transform: rotate(-3deg) scale(1);
+        margin-top: 18px;
+        display: none;
+      }
+      .contract-card.approved .stamp-overlay {
+        display: block;
+      }
+    }
+  </style>
+</head>
+<body>
+  <canvas id="sky-canvas"></canvas>
+  <canvas id="confetti-canvas"></canvas>
+
+  <!-- Surprise Intro Curtain -->
+  <div id="intro-gate" role="dialog" aria-modal="true" aria-label="Birthday Surprise Gate">
+    <div class="intro-card">
+      <div class="gift-bounce">🎁</div>
+      <div class="intro-tag">⚡ Top Secret Delivery • 1 Jan 2027</div>
+      <h2 class="intro-title">Special Surprise for<br /><span class="gold-text">Jeetu Bhaiya (Jitender)</span></h2>
+      <p class="intro-sub">
+        Chote bhai ki taraf se ek <strong>Double Dhamaka</strong> — Happy Birthday + Happy New Year 2027, thode pyaar, dher saari duaayein, aur full roasting ke saath! 😂
+      </p>
+      <button class="btn btn-primary" id="open-surprise-btn" type="button">
+        🎉 Kholo Bhai, Surprise Hai!
+      </button>
+      <div class="intro-note">Volume thoda on rakhna... Birthday tune bhi bajegi! 🎵</div>
+    </div>
+  </div>
+
+  <!-- Top Bar -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#top">
+        <span class="brand-badge">👑</span>
+        <span>Jeetu Bhaiya • 2027</span>
+      </a>
+      <nav class="nav-links" aria-label="Sections">
+        <a href="#cake">🎂 Cake</a>
+        <a href="#jokes">😂 Roast &amp; Jokes</a>
+        <a href="#fun-zone">🎯 Party Poll</a>
+        <a href="#blessings">🙏 Blessings</a>
+        <a href="#letter">💌 Letter</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn" id="music-toggle" type="button" title="Play or mute birthday melody">
+          🔇 Music
+        </button>
+        <button class="icon-btn" id="blast-btn" type="button" title="Launch fireworks">
+          🎆 Boom!
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero reveal visible">
+      <div class="hero-badges">
+        <span class="pill gold">🎂 1 Jan 2027 • Janamdin</span>
+        <span class="pill rose">🎆 Happy New Year 2027</span>
+        <span class="pill">❤️ From Chota Bhai</span>
+      </div>
+
+      <h1>
+        Happy Birthday<br />
+        <span class="gold-text">Jeetu Bhaiya!</span>
+      </h1>
+      <div class="hero-nickname">a.k.a. Jitender — Duniya ka sabse VIP Birthday Boy ✨</div>
+
+      <p class="hero-lead">
+        Kal puri duniya <strong>New Year 2027</strong> ke patake phodegi... aur humari family mein sabko pata hai ki asli celebration toh <strong>Jeetu Bhaiya ke birthday</strong> ki hai! (Aur haan, ek hi cake mein dono kaam niptaane ka scam bhi jaari hai 😂)
+      </p>
+
+      <div class="countdown-wrap" id="countdown-wrap">
+        <div class="countdown-label" id="countdown-label">⏳ Countdown to Double Dhamaka — 1 January 2027</div>
+        <div class="countdown-grid">
+          <div class="time-box">
+            <div class="time-num" id="cd-days">00</div>
+            <div class="time-unit">Days</div>
+          </div>
+          <div class="time-box">
+            <div class="time-num" id="cd-hours">00</div>
+            <div class="time-unit">Hours</div>
+          </div>
+          <div class="time-box">
+            <div class="time-num" id="cd-mins">00</div>
+            <div class="time-unit">Minutes</div>
+          </div>
+          <div class="time-box">
+            <div class="time-num" id="cd-secs">00</div>
+            <div class="time-unit">Seconds</div>
+          </div>
+        </div>
+        <div class="live-banner" id="live-banner">
+          🎉 AAJ TOH JEETU BHAIYA KA DIN HAI! Happy Birthday &amp; Happy New Year 2027! 🥳🎆
+        </div>
+      </div>
+
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#cake">🎂 Virtual Cake Kaato</a>
+        <a class="btn btn-rose" href="#jokes">😂 Roast &amp; Jokes Padho</a>
+        <button class="btn btn-secondary" id="hero-firework-btn" type="button">🎆 Sky Mein Firework Udao</button>
+      </div>
+      <div class="tap-hint">Pro tip: Page pe kahin bhi khaali jagah click / tap karo — aasman mein firework phutega! ✨</div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>🎂 HAPPY BIRTHDAY JITENDER</span>
+        <span>•</span>
+        <span>👑 JEETU BHAIYA OP</span>
+        <span>•</span>
+        <span>🎆 HAPPY NEW YEAR 2027</span>
+        <span>•</span>
+        <span>😂 PARTY PENDING HAI BHAI</span>
+        <span>•</span>
+        <span>❤️ BEST BADE BHAI EVER</span>
+        <span>•</span>
+        <span>🎂 HAPPY BIRTHDAY JITENDER</span>
+        <span>•</span>
+        <span>👑 JEETU BHAIYA OP</span>
+        <span>•</span>
+        <span>🎆 HAPPY NEW YEAR 2027</span>
+        <span>•</span>
+        <span>😂 PARTY PENDING HAI BHAI</span>
+        <span>•</span>
+        <span>❤️ BEST BADE BHAI EVER</span>
+        <span>•</span>
+      </div>
+    </div>
+
+    <!-- VIRTUAL CAKE -->
+    <section id="cake" class="reveal">
+      <div class="section-head">
+        <span class="eyebrow">🎂 Interactive Cake Ceremony</span>
+        <h2>Pehle Wish Maango, Phir Phook Maaro!</h2>
+        <p>Har ek candle pe click karo ya neeche button dabao. (Disclaimer: yeh cake virtual hai, asli cake aur party kal chote bhai ko deni hi padegi! 😄)</p>
+      </div>
+
+      <div class="cake-panel">
+        <div class="cake-stage">
+          <div class="cake" id="birthday-cake">
+            <div class="candles-row" id="candles-row">
+              <button class="candle" type="button" aria-label="Candle 1"><span class="flame"></span><span class="smoke"></span></button>
+              <button class="candle" type="button" aria-label="Candle 2"><span class="flame"></span><span class="smoke"></span></button>
+              <button class="candle" type="button" aria-label="Candle 3"><span class="flame"></span><span class="smoke"></span></button>
+              <button class="candle" type="button" aria-label="Candle 4"><span class="flame"></span><span class="smoke"></span></button>
+              <button class="candle" type="button" aria-label="Candle 5"><span class="flame"></span><span class="smoke"></span></button>
+            </div>
+            <div class="cake-top">
+              <div class="drip-layer"></div>
+              <span class="cake-top-text">★ 1 JAN 2027 ★</span>
+            </div>
+            <div class="cake-base">
+              <span class="cake-base-label">Jeetu Bhaiya</span>
+            </div>
+            <div class="cake-plate"></div>
+          </div>
+          <div class="cake-slice-toast" id="cake-toast">Sab candles jal rahi hain... wish maang lo! ✨</div>
+        </div>
+
+        <div class="cake-info">
+          <h3>Double Celebration Cake 🥳</h3>
+          <p>
+            Ek cake = <strong>Birthday + New Year 2027</strong>! Kitna bachat karwa diya aapne puri family ka. Ab aankhein band karke apna sabse bada 2027 sapna socho aur candles bujhao!
+          </p>
+          <div class="cake-actions">
+            <button class="btn btn-primary" id="blow-all-btn" type="button">💨 Phook Maaro!</button>
+            <button class="btn btn-rose" id="cut-cake-btn" type="button">🔪 Cake Kaato</button>
+            <button class="btn btn-secondary" id="relight-btn" type="button">🔥 Dobara Jalao</button>
+          </div>
+          <div class="wish-reveal-box" id="wish-reveal-box">
+            🤫 <strong>Secret Unlock:</strong> Saari 5 candles bujha do — chote bhai ka special golden blessing unlock hoga!
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- JOKE & ROAST ZONE -->
+    <section id="jokes" class="reveal">
+      <div class="section-head">
+        <span class="eyebrow">😂 Chota Bhai Special • Bina Filter</span>
+        <h2>Jeetu Bhaiya Roast &amp; Comedy Corner</h2>
+        <p>Bura mat maanna bhaiya... pyaar bhi full hai, par birthday pe thodi si taang khichai toh haq banta hai! 😎</p>
+      </div>
+
+      <div class="jokes-grid">
+        <article class="joke-card">
+          <div>
+            <div class="joke-top">
+              <span class="joke-emoji">🎆</span>
+              <span class="joke-tag">1-Jan Scam</span>
+            </div>
+            <h3>Patake Kiske Naam Pe?</h3>
+            <p>Puri duniya New Year welcome karne ke liye patake phodti hai... aur Jeetu Bhaiya balcony mein khade hoke sochte hain: <em>"Wah, itni fan following hai meri!"</em></p>
+          </div>
+          <div class="joke-punch">Confidence level: 1000/10 🔥</div>
+        </article>
+
+        <article class="joke-card">
+          <div>
+            <div class="joke-top">
+              <span class="joke-emoji">🎁</span>
+              <span class="joke-tag">Financial Genius</span>
+            </div>
+            <h3>Ek Gift, Do Kaam!</h3>
+            <p>Family mein sabse bada bachat plan: "Happy Birthday AND Happy New Year beta!" bolke ek hi gift ya ek hi cake mein pura festival nipta dena.</p>
+          </div>
+          <div class="joke-punch">Shark Tank wale bhi shocked hain 😂</div>
+        </article>
+
+        <article class="joke-card">
+          <div>
+            <div class="joke-top">
+              <span class="joke-emoji">📅</span>
+              <span class="joke-tag">Software Update</span>
+            </div>
+            <h3>Calendar vs Age Upgrade</h3>
+            <p>Baaki sab log 1 January ko sirf wall calendar badalte hain. Jeetu Bhaiya sidha apni <strong>Age ka vNext.0 update</strong> install kar lete hain!</p>
+          </div>
+          <div class="joke-punch">Thode bugs hain, par classic edition hai 😉</div>
+        </article>
+
+        <article class="joke-card">
+          <div>
+            <div class="joke-top">
+              <span class="joke-emoji">🏋️</span>
+              <span class="joke-tag">Resolutions Leak</span>
+            </div>
+            <h3>2027 Top 3 Promises</h3>
+            <p>1) Kal se pakka gym jaaunga (valid: 1–3 Jan).<br />2) Raat ko jaldi sounga (status: Failed).<br />3) Chote bhai ko party dunga (status: Pending since ages!).</p>
+          </div>
+          <div class="joke-punch">Is saal toh nibha dena bhai! 🙏</div>
+        </article>
+
+        <article class="joke-card">
+          <div>
+            <div class="joke-top">
+              <span class="joke-emoji">🛋️</span>
+              <span class="joke-tag">Bade Bhai Rule</span>
+            </div>
+            <h3>Walking Remote Control</h3>
+            <p>Bade bhai ki dictionary: "Paani laa de", "Fan band kar", "Charger pass kar". Ghar mein Alexa se pehle hi chota bhai launch ho gaya tha!</p>
+          </div>
+          <div class="joke-punch">Par aapke liye itna toh kar hi sakte hain ❤️</div>
+        </article>
+
+        <article class="joke-card">
+          <div>
+            <div class="joke-top">
+              <span class="joke-emoji">🛡️</span>
+              <span class="joke-tag">Bhai Warranty</span>
+            </div>
+            <h3>Lifetime Chota Bhai Support</h3>
+            <p>Agar 2027 mein koi bhi aapko tang kare, bas awaaz dena! Main full support dunga... aur zarurat padne par safe distance se HD video banaunga.</p>
+          </div>
+          <div class="joke-punch">Bhai-chara on top! 🤝😂</div>
+        </article>
+      </div>
+
+      <!-- Random Joke Generator -->
+      <div class="joke-machine">
+        <span class="eyebrow">🎲 Random Joke Generator</span>
+        <div class="joke-machine-text" id="random-joke-text">
+          Click karo neeche aur Jeetu Bhaiya ke liye ek aur garma-garam joke suno! 😄
+        </div>
+        <button class="btn btn-primary" id="next-joke-btn" type="button">😂 Ek Aur Joke Sunao!</button>
+      </div>
+    </section>
+
+    <!-- METER + PRANK PARTY POLL -->
+    <section id="fun-zone" class="reveal">
+      <div class="section-head">
+        <span class="eyebrow">🎯 Live Survey &amp; Stats</span>
+        <h2>Jeetu Bhaiya 2027 Official Report Card</h2>
+        <p>NASA aur chote bhai ke secret research team ki taraf se taaza report — bilkul genuine (aur thodi dangerous)! 😆</p>
+      </div>
+
+      <div class="fun-split">
+        <!-- Meme Meter -->
+        <div class="panel-card" id="meter-card">
+          <h3>📊 2027 Vibe Meter</h3>
+          <p class="panel-sub">Verified stats as of 1 January 2027</p>
+
+          <div class="meter-item">
+            <div class="meter-label">
+              <span>😎 Swag &amp; Hero Level</span>
+              <span>100%</span>
+            </div>
+            <div class="meter-track">
+              <div class="meter-fill" data-width="100%" style="background: linear-gradient(90deg, #f7c948, #ff8c42);"></div>
+            </div>
+          </div>
+
+          <div class="meter-item">
+            <div class="meter-label">
+              <span>👑 Chote Bhai se Kaam Karwana</span>
+              <span>99%</span>
+            </div>
+            <div class="meter-track">
+              <div class="meter-fill" data-width="99%" style="background: linear-gradient(90deg, #ff4d7d, #ff8c42);"></div>
+            </div>
+          </div>
+
+          <div class="meter-item">
+            <div class="meter-label">
+              <span>🏋️ Gym Consistency (Jan 1–3)</span>
+              <span>12%</span>
+            </div>
+            <div class="meter-track">
+              <div class="meter-fill" data-width="12%" style="background: linear-gradient(90deg, #a78bfa, #6366f1);"></div>
+            </div>
+          </div>
+
+          <div class="meter-item">
+            <div class="meter-label">
+              <span>🍽️ Party Dene ki Speed</span>
+              <span>28%</span>
+            </div>
+            <div class="meter-track">
+              <div class="meter-fill" data-width="28%" style="background: linear-gradient(90deg, #fb7185, #f43f5e);"></div>
+            </div>
+          </div>
+
+          <div class="meter-item">
+            <div class="meter-label">
+              <span>❤️ Dil ka Saaf &amp; Best Bhai</span>
+              <span>∞ / 100</span>
+            </div>
+            <div class="meter-track">
+              <div class="meter-fill" data-width="100%" style="background: linear-gradient(90deg, #4de2c3, #f7c948);"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Prank Party Poll -->
+        <div class="panel-card poll-zone">
+          <div>
+            <h3>🍕 Kal Party Mein Kya Khilaoge?</h3>
+            <p class="panel-sub">Imandaari se choose karo Jeetu Bhaiya... screenshot le raha hoon! 📸</p>
+
+            <div class="poll-options" id="poll-options">
+              <button class="poll-btn" type="button" data-choice="🍕 Pizza + Cold Drink! Deal pakki, kal shaam ko ready rehna! 😍">🍕 Pizza + Cold Drink</button>
+              <button class="poll-btn" type="button" data-choice="🍔 Burger &amp; Fries! Bhai ne dil khush kar diya, triple treat! 🙌">🍔 Burger &amp; Fries</button>
+              <button class="poll-btn" type="button" data-choice="🍨 Ice Cream + Mithai! Thand mein bhi garma-garam celebration! 🥳">🍨 Ice Cream Treat</button>
+              <button class="poll-btn" type="button" data-choice="💸 Seedha UPI / Cash! Sabse smart aur fast option choose kiya bhaiya! 😎">💸 Seedha UPI / Cash</button>
+            </div>
+
+            <div class="dodge-arena" id="dodge-arena">
+              <button id="no-party-btn" type="button">🚫 Party Cancel / No Treat</button>
+            </div>
+          </div>
+
+          <div class="poll-result" id="poll-result">Hint: "Party Cancel" button try karke dekh lo... agar pakad sako toh! 😂</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FUTURE BLESSINGS -->
+    <section id="blessings" class="reveal">
+      <div class="section-head">
+        <span class="eyebrow">🙏 Dil Se Duaayein • 2027</span>
+        <h2>Future Blessings for Jeetu Bhaiya</h2>
+        <p>Mazaak apni jagah... par dil se ek hi dua hai ki 2027 aapki zindagi ka sabse shandar, sabse kamyab aur sabse khushnuma saal bane! ✨</p>
+      </div>
+
+      <div class="blessings-grid">
+        <article class="blessing-card">
+          <div class="blessing-icon">🚀</div>
+          <h3>Udaan &amp; Big Success</h3>
+          <p>Aapki har mehnat is saal rang laaye. Career, business, ya jo bhi goal aapne set kiya hai — usmein aapko zabardast tarakki, respect aur nayi oonchaiyan milein.</p>
+        </article>
+
+        <article class="blessing-card">
+          <div class="blessing-icon">💪</div>
+          <h3>Sehat &amp; Endless Energy</h3>
+          <p>Aap hamesha fit, healthy, tension-free aur full energy se bhare raho. Koi bimari ya pareshani kabhi aapke paas bhi na aaye, aur chehre ki smile hamesha bani rahe.</p>
+        </article>
+
+        <article class="blessing-card">
+          <div class="blessing-icon">💰</div>
+          <h3>Barkat &amp; Prosperity</h3>
+          <p>2027 mein aapki jeb aur bank balance dono rocket ki tarah grow karein... itni barkat ho ki har sapna poora ho (aur chote bhai ki party budget kabhi kam na pade 😉).</p>
+        </article>
+
+        <article class="blessing-card">
+          <div class="blessing-icon">🕊️</div>
+          <h3>Dil ka Sukoon &amp; Khushi</h3>
+          <p>Zindagi mein hamesha sache dost, positive log, aur gehra sukoon mile. Har subah ek nayi ummeed aur har raat ek pyaari muskaan ke saath guzre.</p>
+        </article>
+
+        <article class="blessing-card">
+          <div class="blessing-icon">🌟</div>
+          <h3>Har Sapna Ho Haqeeqat</h3>
+          <p>Jo bhi chote-bade sapne aapne chupke se apne dil mein sambhal kar rakhe hain, Bhagwan kare 2027 mein woh sab ek-ek karke sach ho jaayein.</p>
+        </article>
+
+        <article class="blessing-card">
+          <div class="blessing-icon">👨‍👩‍👦‍👦</div>
+          <h3>Parivaar ka Pyaar &amp; Saath</h3>
+          <p>Humari family hamesha saath rahe, hansti rahe aur khush rahe. Aap hum sabki taqat aur shaan ho — humesha aise hi chamakte raho Jeetu Bhaiya!</p>
+        </article>
+      </div>
+
+      <!-- Lucky Blessing Jar -->
+      <div class="fortune-box">
+        <span class="eyebrow">✨ 2027 Golden Dua Jar</span>
+        <div class="fortune-slip" id="fortune-slip">
+          "Button dabao aur apni 2027 ki ek special lucky dua nikaalo, Jeetu Bhaiya!"
+        </div>
+        <button class="btn btn-primary" id="draw-blessing-btn" type="button">🪄 Lucky Dua Nikaalo</button>
+      </div>
+    </section>
+
+    <!-- HEARTFELT LETTER -->
+    <section id="letter" class="reveal">
+      <div class="letter-card">
+        <div class="letter-seal">💌 Ek Chota Sa Khat, Bade Bhai Ke Naam</div>
+        <h3>Dear Jeetu Bhaiya (Jitender),</h3>
+        <div class="letter-body">
+          <p>
+            Pehle toh <strong>Happy Birthday &amp; Happy New Year 2027!</strong> 🎉 Chahe main kitna bhi chidhaun, roast karun ya mazaak udaaun — sach baat yeh hai ki aap jaise bade bhai milna sach mein kismat ki baat hai.
+          </p>
+          <p>
+            Aapne hamesha mera saath diya hai, samjhaya hai, aur bina dikhaave ke meri fikr ki hai. Humari masti, choti-moti nok-jhok aur hansi-mazaak mere liye sabse khoobsurat yaadein hain.
+          </p>
+          <p>
+            Aane wala saal 2027 aapke liye sirf naya calendar nahi, balki <strong>nayi kamyabi, acchi sehat, beinteha khushiyan aur bade sapne poora hone ka saal</strong> ban kar aaye — dil se bas yahi dua hai.
+          </p>
+          <p>
+            Hamesha khush raho, aage badho, aur tension kam liya karo — kyunki jab tak chota bhai hai, aap akela nahi ho! Ab bas kal ki mast si party plan kar lena! 😎❤️
+          </p>
+        </div>
+
+        <div class="letter-sign">
+          <div>
+            <div class="sign-meta">Hamesha aapka sabse bada fan &amp; partner-in-crime,</div>
+            <div class="sign-name">Aapka Chota Bhai ❤️</div>
+          </div>
+          <div class="sign-meta">1 January 2027 • Double Dhamaka Edition</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- OFFICIAL 2027 CONTRACT -->
+    <section class="reveal">
+      <div class="contract-card" id="contract-card">
+        <div class="contract-head">
+          <h3>📜 2027 Official Bhai Contract</h3>
+          <span class="pill gold">Legally Funny™</span>
+        </div>
+        <p style="color: var(--muted); margin-bottom: 16px;">
+          Main, <strong>Jitender (a.k.a. Jeetu Bhaiya)</strong>, poore hosh aur khushi mein niche diye gaye 2027 rules accept karta hoon:
+        </p>
+        <ul class="contract-list">
+          <li>
+            <label>
+              <input type="checkbox" checked />
+              <span>Main 2027 mein apni sehat, khushi aur sapno ko #1 priority dunga.</span>
+            </label>
+          </li>
+          <li>
+            <label>
+              <input type="checkbox" checked />
+              <span>Main chote bhai ko 1 Jan ki zabardast birthday + New Year party dunga (bahaana nahi chalega! 😂).</span>
+            </label>
+          </li>
+          <li>
+            <label>
+              <input type="checkbox" checked />
+              <span>Main har mushkil mein positive rahunga aur bina wajah zyada stress nahi lunga.</span>
+            </label>
+          </li>
+        </ul>
+        <button class="btn btn-primary" id="sign-contract-btn" type="button">✍️ Stamp &amp; Approve Karo!</button>
+        <div class="stamp-overlay">
+          ✅ APPROVED<br />BY JEETU BHAIYA<br />1 JAN 2027
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <h2>Happy Birthday <span class="gold-text">Jitender</span> &amp; Happy New Year 2027! 🎂🎆</h2>
+    <p>Pura 2027 aapke liye shandar, hansi se bhara aur kamyab rahe — hamesha chamakte raho Jeetu Bhaiya! ❤️</p>
+    <div class="footer-actions">
+      <button class="btn btn-primary" id="footer-firework-btn" type="button">🚀 Mega Fireworks!</button>
+      <button class="btn btn-secondary" id="copy-wish-btn" type="button">📋 Copy WhatsApp Wish</button>
+      <button class="btn btn-secondary" id="replay-intro-btn" type="button">🎁 Replay Surprise</button>
+    </div>
+    <div class="tiny-credit">Dil se banaya gaya • Sirf aur sirf Jeetu Bhaiya ke liye, Chote Bhai ki taraf se ❤️</div>
+  </footer>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (() => {
+      const $ = (s) => document.querySelector(s);
+      const $$ = (s) => Array.from(document.querySelectorAll(s));
+
+      // ---------- Toast ----------
+      let toastTimer;
+      function showToast(msg) {
+        const el = $('#toast');
+        el.textContent = msg;
+        el.classList.add('show');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => el.classList.remove('show'), 2800);
+      }
+
+      // ---------- Web Audio Birthday Melody (Offline-ready!) ----------
+      let audioCtx = null;
+      let musicPlaying = false;
+      let melodyTimer = null;
+      let noteIdx = 0;
+
+      // Happy Birthday melody (C4 = 261.63)
+      const melody = [
+        [261.63, 260], [261.63, 260], [293.66, 480], [261.63, 480], [349.23, 480], [329.63, 820],
+        [261.63, 260], [261.63, 260], [293.66, 480], [261.63, 480], [392.00, 480], [349.23, 820],
+        [261.63, 260], [261.63, 260], [523.25, 480], [440.00, 480], [349.23, 480], [329.63, 480], [293.66, 760],
+        [466.16, 260], [466.16, 260], [440.00, 480], [349.23, 480], [392.00, 480], [349.23, 920]
+      ];
+
+      function ensureAudio() {
+        try {
+          if (!audioCtx) {
+            const Ctx = window.AudioContext || window.webkitAudioContext;
+            if (Ctx) audioCtx = new Ctx();
+          }
+          if (audioCtx && audioCtx.state === 'suspended') audioCtx.resume();
+        } catch (e) { /* ignore */ }
+      }
+
+      function playTone(freq, durMs, vol = 0.08, type = 'triangle') {
+        if (!audioCtx) return;
+        try {
+          const osc = audioCtx.createOscillator();
+          const gain = audioCtx.createGain();
+          osc.type = type;
+          osc.frequency.setValueAtTime(freq, audioCtx.currentTime);
+          gain.gain.setValueAtTime(0.001, audioCtx.currentTime);
+          gain.gain.exponentialRampToValueAtTime(vol, audioCtx.currentTime + 0.025);
+          gain.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + durMs / 1000);
+          osc.connect(gain);
+          gain.connect(audioCtx.destination);
+          osc.start();
+          osc.stop(audioCtx.currentTime + durMs / 1000 + 0.04);
+        } catch (e) { /* ignore */ }
+      }
+
+      function playNextNote() {
+        if (!musicPlaying) return;
+        const [freq, dur] = melody[noteIdx];
+        playTone(freq, dur, 0.075, 'triangle');
+        noteIdx = (noteIdx + 1) % melody.length;
+        const gap = noteIdx === 0 ? 700 : 75;
+        melodyTimer = setTimeout(playNextNote, dur + gap);
+      }
+
+      function setMusicState(on) {
+        musicPlaying = on;
+        const btn = $('#music-toggle');
+        if (on) {
+          ensureAudio();
+          btn.textContent = '🎵 Music On';
+          clearTimeout(melodyTimer);
+          playNextNote();
+        } else {
+          btn.textContent = '🔇 Music';
+          clearTimeout(melodyTimer);
+        }
+      }
+
+      $('#music-toggle').addEventListener('click', () => {
+        setMusicState(!musicPlaying);
+        showToast(musicPlaying ? '🎵 Happy Birthday tune chalu!' : '🔇 Music mute kar diya');
+      });
+
+      function playCelebrationChime() {
+        ensureAudio();
+        [523.25, 659.25, 783.99, 1046.5].forEach((f, i) => {
+          setTimeout(() => playTone(f, 260, 0.07, 'sine'), i * 80);
+        });
+      }
+
+      // ---------- Sky Stars + Fireworks Canvas ----------
+      const sky = $('#sky-canvas');
+      const sCtx = sky.getContext('2d');
+      let W = window.innerWidth, H = window.innerHeight;
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+
+      let stars = [];
+      let sparks = [];
+      let rockets = [];
+
+      function resizeCanvases() {
+        W = window.innerWidth;
+        H = window.innerHeight;
+        sky.width = W * dpr;
+        sky.height = H * dpr;
+        sCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+        conf.width = W * dpr;
+        conf.height = H * dpr;
+        cCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+        stars = Array.from({ length: Math.min(90, Math.floor(W / 14)) }, () => ({
+          x: Math.random() * W,
+          y: Math.random() * H,
+          r: Math.random() * 1.6 + 0.35,
+          a: Math.random(),
+          da: (Math.random() * 0.015 + 0.004) * (Math.random() < 0.5 ? 1 : -1)
+        }));
+      }
+
+      const fwColors = ['#f7c948', '#ff4d7d', '#4de2c3', '#ff8c42', '#a78bfa', '#fff3c4'];
+
+      function explode(x, y, count = 48) {
+        const baseColor = fwColors[Math.floor(Math.random() * fwColors.length)];
+        for (let i = 0; i < count; i++) {
+          const angle = (Math.PI * 2 * i) / count + (Math.random() - 0.5) * 0.25;
+          const speed = Math.random() * 4.4 + 1.4;
+          sparks.push({
+            x, y,
+            vx: Math.cos(angle) * speed,
+            vy: Math.sin(angle) * speed,
+            life: 1,
+            decay: Math.random() * 0.014 + 0.011,
+            color: Math.random() < 0.72 ? baseColor : '#ffffff',
+            size: Math.random() * 2.4 + 1.2
+          });
+        }
+      }
+
+      function launchRocket(tx = Math.random() * (W * 0.8) + W * 0.1, ty = Math.random() * (H * 0.38) + 80) {
+        rockets.push({
+          x: tx + (Math.random() - 0.5) * 80,
+          y: H + 10,
+          tx, ty,
+          vx: (tx - (tx + (Math.random() - 0.5) * 80)) / 36,
+          vy: -Math.max(8, (H - ty) / 36),
+          color: fwColors[Math.floor(Math.random() * fwColors.length)]
+        });
+      }
+
+      function megaSalvo(rounds = 6) {
+        for (let i = 0; i < rounds; i++) {
+          setTimeout(() => launchRocket(), i * 240);
+        }
+      }
+
+      // ---------- Confetti Canvas ----------
+      const conf = $('#confetti-canvas');
+      const cCtx = conf.getContext('2d');
+      let confettiPieces = [];
+
+      function burstConfetti(x = W / 2, y = H * 0.32, count = 90) {
+        for (let i = 0; i < count; i++) {
+          const angle = Math.random() * Math.PI * 2;
+          const speed = Math.random() * 9 + 3;
+          confettiPieces.push({
+            x, y,
+            vx: Math.cos(angle) * speed,
+            vy: Math.sin(angle) * speed - 4,
+            w: Math.random() * 9 + 5,
+            h: Math.random() * 5 + 3,
+            rot: Math.random() * Math.PI,
+            vr: (Math.random() - 0.5) * 0.25,
+            color: fwColors[Math.floor(Math.random() * fwColors.length)],
+            life: 1
+          });
+        }
+      }
+
+      function tick() {
+        sCtx.clearRect(0, 0, W, H);
+        for (const st of stars) {
+          st.a += st.da;
+          if (st.a > 1 || st.a < 0.15) st.da *= -1;
+          sCtx.globalAlpha = st.a;
+          sCtx.fillStyle = '#fff8eb';
+          sCtx.beginPath();
+          sCtx.arc(st.x, st.y, st.r, 0, Math.PI * 2);
+          sCtx.fill();
+        }
+        sCtx.globalAlpha = 1;
+
+        for (let i = rockets.length - 1; i >= 0; i--) {
+          const r = rockets[i];
+          r.x += (r.tx - r.x) * 0.06;
+          r.y += r.vy;
+          sCtx.fillStyle = r.color;
+          sCtx.beginPath();
+          sCtx.arc(r.x, r.y, 2.6, 0, Math.PI * 2);
+          sCtx.fill();
+          if (r.y <= r.ty) {
+            explode(r.x, r.y, 52);
+            rockets.splice(i, 1);
+          }
+        }
+
+        for (let i = sparks.length - 1; i >= 0; i--) {
+          const p = sparks[i];
+          p.x += p.vx;
+          p.y += p.vy;
+          p.vy += 0.045;
+          p.vx *= 0.985;
+          p.life -= p.decay;
+          if (p.life <= 0) {
+            sparks.splice(i, 1);
+            continue;
+          }
+          sCtx.globalAlpha = p.life;
+          sCtx.fillStyle = p.color;
+          sCtx.beginPath();
+          sCtx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
+          sCtx.fill();
+        }
+        sCtx.globalAlpha = 1;
+
+        cCtx.clearRect(0, 0, W, H);
+        for (let i = confettiPieces.length - 1; i >= 0; i--) {
+          const c = confettiPieces[i];
+          c.x += c.vx;
+          c.y += c.vy;
+          c.vy += 0.19;
+          c.vx *= 0.985;
+          c.rot += c.vr;
+          c.life -= 0.0085;
+          if (c.life <= 0 || c.y > H + 30) {
+            confettiPieces.splice(i, 1);
+            continue;
+          }
+          cCtx.save();
+          cCtx.globalAlpha = Math.min(1, c.life * 1.4);
+          cCtx.translate(c.x, c.y);
+          cCtx.rotate(c.rot);
+          cCtx.fillStyle = c.color;
+          cCtx.fillRect(-c.w / 2, -c.h / 2, c.w, c.h);
+          cCtx.restore();
+        }
+
+        requestAnimationFrame(tick);
+      }
+
+      window.addEventListener('resize', resizeCanvases);
+      resizeCanvases();
+      tick();
+
+      // Gentle ambient fireworks every few seconds
+      setInterval(() => {
+        if (document.visibilityState === 'visible') launchRocket();
+      }, 3600);
+
+      // Click empty space to launch fireworks
+      document.addEventListener('click', (e) => {
+        if (e.target.closest('button, a, input, label, .intro-card, .cake, .letter-card')) return;
+        explode(e.clientX, e.clientY, 36);
+      });
+
+      // ---------- Intro Gate ----------
+      const introGate = $('#intro-gate');
+      $('#open-surprise-btn').addEventListener('click', () => {
+        introGate.classList.add('hidden');
+        setMusicState(true);
+        burstConfetti(W / 2, H * 0.42, 130);
+        megaSalvo(6);
+        showToast('🎉 Happy Birthday Jeetu Bhaiya & Happy New Year 2027!');
+      });
+
+      $('#replay-intro-btn').addEventListener('click', () => {
+        introGate.classList.remove('hidden');
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+
+      $('#blast-btn').addEventListener('click', () => {
+        megaSalvo(5);
+        burstConfetti(W * 0.5, 90, 70);
+        playCelebrationChime();
+        showToast('🎆 Boom! Jeetu Bhaiya ke naam ke patake!');
+      });
+
+      $('#hero-firework-btn').addEventListener('click', () => {
+        megaSalvo(7);
+        playCelebrationChime();
+        showToast('🎆 Aasman mein full fireworks chalu!');
+      });
+
+      $('#footer-firework-btn').addEventListener('click', () => {
+        megaSalvo(9);
+        burstConfetti(W / 2, H * 0.5, 130);
+        playCelebrationChime();
+        showToast('🚀 2027 Double Dhamaka Celebration!');
+      });
+
+      // ---------- Countdown to 1 Jan 2027 ----------
+      const target = new Date(2027, 0, 1, 0, 0, 0).getTime();
+      const cdWrap = $('#countdown-wrap');
+      const cdLabel = $('#countdown-label');
+
+      function updateCountdown() {
+        const now = Date.now();
+        const diff = target - now;
+        if (diff <= 0) {
+          cdWrap.classList.add('is-live');
+          cdLabel.textContent = '🥳 1 JANUARY 2027 IS HERE!';
+          return;
+        }
+        const d = Math.floor(diff / 86400000);
+        const h = Math.floor((diff % 86400000) / 3600000);
+        const m = Math.floor((diff % 3600000) / 60000);
+        const s = Math.floor((diff % 60000) / 1000);
+        $('#cd-days').textContent = String(d).padStart(2, '0');
+        $('#cd-hours').textContent = String(h).padStart(2, '0');
+        $('#cd-mins').textContent = String(m).padStart(2, '0');
+        $('#cd-secs').textContent = String(s).padStart(2, '0');
+      }
+      updateCountdown();
+      setInterval(updateCountdown, 1000);
+
+      // ---------- Interactive Cake ----------
+      const candles = $$('.candle');
+      const cakeToast = $('#cake-toast');
+      const wishBox = $('#wish-reveal-box');
+      const cakeEl = $('#birthday-cake');
+      let unlockedOnce = false;
+
+      function checkCandles() {
+        const remaining = candles.filter((c) => !c.classList.contains('out')).length;
+        if (remaining === 0) {
+          cakeToast.textContent = '🎉 Yayy! Saari candles bujh gayi! Happy Birthday Jeetu Bhaiya!';
+          wishBox.classList.add('celebrated');
+          wishBox.innerHTML = '🏆 <strong>Golden Blessing Unlocked:</strong> Bhagwan kare 2027 mein Jeetu Bhaiya ka har sapna, har dua aur har plan superhit ho! (Aur chote bhai ko kal triple cheese pizza mile! 😂❤️)';
+          if (!unlockedOnce) {
+            unlockedOnce = true;
+            burstConfetti(W / 2, H * 0.45, 130);
+            megaSalvo(6);
+            playCelebrationChime();
+          }
+        } else {
+          cakeToast.textContent = `${remaining} candle${remaining > 1 ? 's' : ''} baaki hain — jaldi phook maaro! 💨`;
+        }
+      }
+
+      candles.forEach((c) => {
+        c.addEventListener('click', () => {
+          if (!c.classList.contains('out')) {
+            c.classList.add('out');
+            playTone(300, 140, 0.04, 'sine');
+            checkCandles();
+          }
+        });
+      });
+
+      $('#blow-all-btn').addEventListener('click', () => {
+        candles.forEach((c, i) => {
+          setTimeout(() => {
+            c.classList.add('out');
+            if (i === candles.length - 1) checkCandles();
+          }, i * 110);
+        });
+      });
+
+      $('#cut-cake-btn').addEventListener('click', () => {
+        cakeEl.classList.toggle('cut');
+        burstConfetti(W / 2, H * 0.48, 70);
+        playCelebrationChime();
+        showToast('🍰 Sabse bada piece Chote Bhai ke liye... sorry rules are rules! 😂');
+        cakeToast.textContent = 'Cake cut ho gaya! Ab kal asli party confirm samjhu? 😄';
+      });
+
+      $('#relight-btn').addEventListener('click', () => {
+        unlockedOnce = false;
+        candles.forEach((c) => c.classList.remove('out'));
+        wishBox.classList.remove('celebrated');
+        wishBox.innerHTML = '🤫 <strong>Secret Unlock:</strong> Saari 5 candles bujha do — chote bhai ka special golden blessing unlock hoga!';
+        cakeToast.textContent = 'Candles dobara jal gayi! Ek aur wish maang lo ✨';
+      });
+
+      // ---------- Random Joke Generator ----------
+      const extraJokes = [
+        'Jeetu Bhaiya ko New Year pe alag se happy kyun bolna padta hai? Kyunki woh khud hi 1 Jan ka sabse bada dhamaka hain! 😂',
+        'Doctor: "Jeetu bhai, tension mat liya karo." Jeetu Bhaiya: "Tension nahi leta sir, bas chota bhai party maangta hai toh BP badh jaata hai!"',
+        'History fact: 1 January ko calendar isliye naya banaya gaya tha taaki Jeetu Bhaiya ko yaad rahe ki ek saal aur bade ho gaye! 🤪',
+        'Chote bhai ka sabse bada dard: Jab Jeetu Bhaiya ke birthday pe mehmaan kahein "Beta, jaa thande paani ka glass le aa."',
+        '2027 Prediction: Jeetu Bhaiya ka bank balance badhega, swag badhega, aur hair-styling mein laga time 15 minute se 25 minute ho jaayega! 💇‍♂️',
+        'Agar Jeetu Bhaiya kabhi late hon toh samajh jao — ya toh so rahe hain, ya mirror ko hi "Hi handsome" bol rahe hain! 😎',
+        'Bade bhai ki superpower: Apni galti bhi itne confidence se justify karte hain ki chota bhai khud sorry bol de! 😂',
+        '1 January wale logon ki sabse acchi baat: Har party mein double reason hota hai — aur Bill? Hamesha Bade Bhai ke naam! 💸',
+        'New Year Resolution #1 for Jitender: Subah 6 baje uthunga... Reality: 6 baje toh sirf karwat badalta hoon bhai! 😴',
+        'Log kehte hain bade bhai daant te hain... humare Jeetu Bhaiya toh sirf VIP guidance dete hain (volume thoda full hota hai bas)! 📢😂',
+        'Google ne bhi confirm kar diya: "Best Bade Bhai named Jitender" search karo, seedha Jeetu Bhaiya ka naam aayega! 👑'
+      ];
+      let jokeCursor = 0;
+
+      $('#next-joke-btn').addEventListener('click', () => {
+        const box = $('#random-joke-text');
+        box.style.opacity = '0';
+        setTimeout(() => {
+          box.textContent = extraJokes[jokeCursor % extraJokes.length];
+          jokeCursor++;
+          box.style.opacity = '1';
+        }, 160);
+        playTone(587.33, 120, 0.05, 'triangle');
+      });
+
+      // ---------- Party Poll & Dodging Button ----------
+      const pollBtns = $$('.poll-btn');
+      const pollResult = $('#poll-result');
+
+      pollBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          pollBtns.forEach((b) => b.classList.remove('selected'));
+          btn.classList.add('selected');
+          pollResult.textContent = btn.dataset.choice;
+          burstConfetti(W / 2, H * 0.55, 65);
+          playCelebrationChime();
+          showToast('📸 Deal locked! Screenshot save ho gaya! 😂');
+        });
+      });
+
+      const noBtn = $('#no-party-btn');
+      const arena = $('#dodge-arena');
+      const dodgeMsgs = [
+        'Nice try bhaiya! 😂',
+        'Party cancel nahi ho sakti!',
+        'Yeh button chote bhai ne hack kiya hai 😜',
+        'Seedha Pizza choose karo!',
+        'Itni aasani se nahi bachoge! 🤣'
+      ];
+      let dodgeCount = 0;
+
+      function moveDodgeButton() {
+        const maxX = Math.max(12, arena.clientWidth - noBtn.offsetWidth - 12);
+        const maxY = Math.max(6, arena.clientHeight - noBtn.offsetHeight - 6);
+        const nx = Math.floor(Math.random() * maxX);
+        const ny = Math.floor(Math.random() * maxY);
+        noBtn.style.left = `${nx}px`;
+        noBtn.style.top = `${ny}px`;
+        noBtn.style.transform = 'none';
+        pollResult.textContent = dodgeMsgs[dodgeCount % dodgeMsgs.length];
+        dodgeCount++;
+      }
+
+      noBtn.addEventListener('mouseenter', moveDodgeButton);
+      noBtn.addEventListener('touchstart', (e) => {
+        e.preventDefault();
+        moveDodgeButton();
+      }, { passive: false });
+      noBtn.addEventListener('click', (e) => {
+        e.preventDefault();
+        moveDodgeButton();
+      });
+
+      // ---------- Lucky Blessing Jar ----------
+      const blessings = [
+        '“2027 mein aapki kamyabi itni badi ho ki log aapka naam respect aur garv se lein!” ✨',
+        '“Hamesha sehatmand, khush aur tension-free raho — aapki smile humare ghar ki roshni hai!” 💛',
+        '“Aapke har ruke hue kaam is saal chutki bajate hi poore ho jaayein!” 🚀',
+        '“Bhagwan aapko woh sab de jo aapne manga hai, aur usse bhi zyada jo aap deserve karte ho!” 🙏',
+        '“Naye saal mein aapke account mein barkat aur zindagi mein sukoon dono double ho jaayein!” 💰🕊️',
+        '“Har safar aasaan ho, har faisla sahi ho, aur har din yaadgaar ban jaaye!” 🌟',
+        '“Aapko hamesha aise log milein jo aapki qadar karein aur dil se saath nibhayein!” 🤝',
+        '“Jeetu Bhaiya, 2027 aapka Golden Year hai — bina dare bade sapne dekho, hum hamesha saath hain!” 👑',
+        '“Bonus Dua: Is saal aap gym kam se kam February tak continue kar lo... baaki sab badhiya hoga! 😂”'
+      ];
+      let bIdx = 0;
+
+      $('#draw-blessing-btn').addEventListener('click', () => {
+        const slip = $('#fortune-slip');
+        slip.style.opacity = '0';
+        setTimeout(() => {
+          slip.textContent = blessings[bIdx % blessings.length];
+          bIdx++;
+          slip.style.opacity = '1';
+        }, 160);
+        playCelebrationChime();
+        explode(W * (0.25 + Math.random() * 0.5), H * 0.35, 32);
+      });
+
+      // ---------- Contract E-Sign ----------
+      $('#sign-contract-btn').addEventListener('click', () => {
+        const card = $('#contract-card');
+        card.classList.add('approved');
+        burstConfetti(W / 2, H * 0.6, 110);
+        megaSalvo(4);
+        playCelebrationChime();
+        showToast('✅ Official Stamp Lag Gaya! Party pakki Jeetu Bhaiya! 🥳');
+      });
+
+      // ---------- Copy WhatsApp Wish ----------
+      $('#copy-wish-btn').addEventListener('click', async () => {
+        const msg =
+          `🎂 Happy Birthday Jeetu Bhaiya (Jitender) & Happy New Year 2027! 🎆\n\n` +
+          `Puri duniya naya saal manati hai, aur humari family sochti hai ek hi cake mein dono kaam nipta do! 😂\n` +
+          `Dil se dua hai ki 2027 aapke liye shandar kamyabi, zabardast sehat, dher saara paisa aur beinteha khushiyan le kar aaye! ✨\n` +
+          `Hamesha khush raho bhaiya — aur kal ki party pakki rakhna! 🍕🥳\n\n` +
+          `— Aapka Chota Bhai ❤️`;
+        try {
+          await navigator.clipboard.writeText(msg);
+          showToast('📋 Wish copy ho gayi! WhatsApp pe paste kar do!');
+        } catch {
+          showToast('Copy nahi ho paya — manually select kar lo!');
+        }
+      });
+
+      // ---------- Scroll Reveal + Animate Meters ----------
+      const io = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            if (entry.target.id === 'fun-zone') {
+              $$('.meter-fill').forEach((bar) => {
+                bar.style.width = bar.dataset.width;
+              });
+            }
+          }
+        });
+      }, { threshold: 0.14 });
+
+      $$('.reveal').forEach((el) => io.observe(el));
+    })();
+  </script>
+</body>
+</html>
